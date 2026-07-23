@@ -1,0 +1,2 @@
+# Task-
+Interview Task: Generative AI with LSTM - Text Generation
